@@ -1,0 +1,211 @@
+.header {
+    text-align: center;
+    background-color: rgb(24, 23, 23);
+    color: aliceblue;
+    padding: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+}
+
+.Fronted {
+    text-align: center;
+    color: rgb(74, 158, 231);
+    padding: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.body {
+    margin: 0;
+    background-color: rgba(29, 28, 28, 0.904); 
+    opacity: 0.8; 
+}
+
+.skills {
+    margin: 0;
+    text-align: left;
+    padding: 8px;
+    font-family: monospace;
+    color: azure;
+}
+
+.separator {
+    width: 100%;
+    height: 1px;
+    background-color: #121213;
+}
+
+/* Секция плейлиста */
+.playlist-section {
+  max-width: 400px;
+  margin: 20px auto;
+  background-color: #1d1c1c;
+  padding: 15px;
+  border-radius: 10px;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.playlist-section h3 {
+  text-align: center;
+  color: #4a9ee7;
+  margin-bottom: 10px;
+  font-family: 'Lucida Sans', sans-serif;
+}
+
+.playlist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.playlist li {
+  padding: 10px;
+  margin: 5px 0;
+  background-color: #2a2929;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.playlist li:hover {
+  background-color: #4a9ee7;
+  color: #fff;
+}
+
+.playlist li.active {
+  background-color: #4a9ee7;
+  font-weight: bold;
+}
+
+#bottom-player {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 120px; /* достаточно для спектра и ползунка */
+  background: #1d1c1c;
+  display: flex;
+  align-items: center; /* центрирует элементы вертикально */
+  justify-content: space-between; /* кнопка и название слева, спектр справа */
+  padding: 10px 20px;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.5);
+  z-index: 1000;
+}
+
+#play-pause {
+  background: none;
+  border: none;
+  color: #4a9ee7;
+  font-size: 24px;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+#track-name {
+  color: #fff;
+  font-family: sans-serif;
+  margin-right: 20px;
+}
+
+#visual-container {
+  display: flex;
+  flex-direction: column; /* колонка: canvas сверху, ползунок снизу */
+  justify-content: center; /* центрируем содержимое по вертикали */
+  align-items: center; /* центрируем горизонтально */
+  flex: 2; /* занимает оставшееся место справа */
+}
+
+canvas#wave {
+  height: 80px;
+  width: 100%;
+  background: #1d1c1c;
+  display: block;
+}
+
+#seek-slider {
+  width: 100%;
+  margin-top: 5px;
+  accent-color: #aaa;
+  background: #222;
+}
+
+/* Мобильная адаптация */
+@media (max-width: 600px) {
+  .header {
+    font-size: 18px;
+    padding: 8px;
+  }
+
+  .Fronted {
+    font-size: 16px;
+    padding: 6px;
+  }
+
+  .skills {
+    font-size: 14px;
+    padding: 6px;
+  }
+
+  .playlist-section {
+    max-width: 95%;
+    padding: 10px;
+  }
+
+  .playlist li {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  #bottom-player {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+  }
+
+  #play-pause {
+    font-size: 28px;
+    margin-bottom: 5px;
+  }
+
+  #track-name {
+    margin-right: 0;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 5px;
+  }
+
+  #visual-container {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 5px;
+  }
+
+  canvas#wave {
+    height: 60px;
+  }
+
+  #seek-slider {
+    width: 95%;
+    margin-top: 5px;
+  }
+}
+
+/* Дополнительно для очень маленьких экранов (<400px) */
+@media (max-width: 400px) {
+  .playlist li {
+    font-size: 12px;
+    padding: 6px;
+  }
+
+  #play-pause {
+    font-size: 24px;
+  }
+
+  #track-name {
+    font-size: 12px;
+  }
+
+  canvas#wave {
+    height: 50px;
+  }
+}

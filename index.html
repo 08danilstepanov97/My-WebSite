@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>My WebSite</title>
+</head>
+<body class="body">
+    <Header class="header">
+        <h1>My WebSite</h1>
+        <h2 class="Fronted">Fronted developer beginner</h2>
+    </Header>
+
+    <main>
+        <section class="skills">
+            <h2>Dedicated to Eminem fans</h2>
+        </section>
+    </main>
+
+    <hr class="separator">
+
+    <br>
+
+<section class="playlist-section">
+  <h3>Select track:</h3>
+  <ul class="playlist">
+    <li data-src="audio/Akon Feat. Eminem - Smack That.mp3" class="active">Akon Feat. Eminem - Smack</li>
+    <li data-src="audio/Eminem - Lose Yourself.mp3">Eminem - Lose Yourself</li>
+    <li data-src="audio/Eminem - Superman.mp3">Eminem - Superman</li>
+  </ul>
+</section>
+
+<div id="bottom-player">
+  <button id="play-pause">▶</button>
+  <span id="track-name">Akon Feat. Eminem - Smack</span>
+
+  <div id="visual-container">
+    <canvas id="wave" width="800" height="80"></canvas>
+    <input id="seek-slider" type="range" min="0" max="100" value="0">
+  </div>
+</div>
+
+
+
+
+<script src="script.js"></script> 
+</body>
+</html>
